@@ -1,0 +1,46 @@
+name: sun_agri
+description: "Smart Agri AI - AI-powered farming assistant"
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.10.7
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.8
+  
+  # State Management
+  provider: ^6.1.2
+  
+  # AI & APIs
+  google_generative_ai: ^0.4.1
+  http: ^1.2.2
+  
+  # UI & Charts
+  fl_chart: ^0.69.0
+  google_fonts: ^6.2.1
+  
+  # Media
+  image_picker: ^1.1.2
+  camera: ^0.11.0+2
+  
+  # Speech
+  speech_to_text: ^7.0.0
+  
+  # Utils
+  shared_preferences: ^2.3.3
+  geolocator: ^13.0.2
+  permission_handler: ^11.3.1
+  intl: ^0.19.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
